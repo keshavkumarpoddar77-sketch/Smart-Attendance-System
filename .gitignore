@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+venv311/
+.env
+.venv/
+
+# Environment variables
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Face recognition generated files
+*.pkl
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded/generated face images
+data/faces/
+data/embeddings/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs
+*.log
